@@ -1,11 +1,11 @@
 :root {
   --ink: #1d2a32;
   --muted-ink: #5f6f77;
-  --page: #f4f7f7;
+  --page: #eee4f9;
   --surface: #ffffff;
   --surface-muted: #f8fbfb;
-  --accent: #2d6a73;
-  --accent-dark: #1f535b;
+  --accent: #6e2ebc;
+  --accent-dark: #360c69;
   --border: #d7e0e2;
   --focus: #f2bc57;
 }
@@ -48,9 +48,9 @@ button {
 .eyebrow, .section-label {
   margin: 0 0 8px;
   color: var(--accent);
-  font-size: 0.78rem;
+  font-size: 1.5rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+
 }
 
 h1,
@@ -67,7 +67,7 @@ h1 {
 
 h2 {
   margin-bottom: 0;
-  font-size: 1.5rem;
+  font-size: 2rem;
 }
 
 .intro {
@@ -132,7 +132,7 @@ td {
 }
 
 th {
-  background: #f1f6f6;
+  background: #dac9ee;
   color: var(--ink);
   font-size: 0.85rem;
   font-weight: 700;
@@ -147,7 +147,7 @@ input{
   min-width: 135px;
   padding: 10px 11px;
   border: 1px solid #bdcbcf;
-  border-radius: 8px;
+  border-radius: 5px;
   background: #ffffff;
   color: var(--ink);
 }
@@ -161,7 +161,7 @@ input:focus {
   min-height: 48px;
   padding: 12px 18px;
   border: 0;
-  border-radius: 10px;
+  border-radius: 5px;
   background: var(--accent);
   color: #ffffff;
   font-weight: 700;
